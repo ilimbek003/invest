@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/static/css/main.2064ef0b.css",
+    "main.js": "/static/js/main.aa324ac3.js",
+    "static/media/104.svg": "/static/media/104.7ee220a9d7f718352f86a292b905ebda.svg",
+    "static/media/bacfone.png": "/static/media/bacfone.068211d727185a01a4c5.png",
+    "static/media/neoinvest.svg": "/static/media/neoinvest.4f0c129379dd7930726bba825188c06d.svg",
+    "static/media/settings.png": "/static/media/settings.d6546b72f0526b0796f0.png",
+    "static/media/profile.png": "/static/media/profile.c1a4e5fd4255dad4b563.png",
+    "static/media/reactor.svg": "/static/media/reactor.04d1513146935b42c09315c62beb39bf.svg",
+    "static/media/user.png": "/static/media/user.7dd0cec69bdc8bc61748.png",
+    "static/media/glasten.ttf": "/static/media/glasten.5a01d682f76a3dbae6e3.ttf",
+    "static/media/qr-codes.jpg": "/static/media/qr-codes.4ef4be1fec3f3ea5962c.jpg",
+    "static/media/lider.png": "/static/media/lider.09f739363f9c3fef2571.png",
+    "static/media/set-active.png": "/static/media/set-active.87200ac8138070fcfc44.png",
+    "static/media/product-active.png": "/static/media/product-active.fe27e732c60daadb5e22.png",
+    "static/media/add-active.png": "/static/media/add-active.88fb317d37d036f0bdd8.png",
+    "static/media/follow-active.png": "/static/media/follow-active.95129f8deb7078385279.png",
+    "static/media/home-active.png": "/static/media/home-active.5efb426323e66b75d89e.png",
+    "static/media/Subtract.svg": "/static/media/Subtract.fecfc7364aaa4029fe5d51b8e9f87a89.svg",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/index.html",
+    "static/media/Danger Triangle.svg": "/static/media/Danger Triangle.3168318e5b10fcb04baf199630ac335c.svg",
+    "static/media/105.svg": "/static/media/105.dd0db97ea6e8926d5c22c19024b1e02a.svg",
+    "main.2064ef0b.css.map": "/static/css/main.2064ef0b.css.map",
+    "main.aa324ac3.js.map": "/static/js/main.aa324ac3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2064ef0b.css",
+    "static/js/main.aa324ac3.js"
+  ]
+}
